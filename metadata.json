@@ -1,0 +1,8 @@
+{
+  "name": "Dawat-e-Walima · Shahid & Shama",
+  "description": "Official Dawat-e-Walima wedding invitation for Shahid Shaikh & Shama Khan on Wednesday, 23rd December 2026 at Madni Baug Marriage Hall, Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
